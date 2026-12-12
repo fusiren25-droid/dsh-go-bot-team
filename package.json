@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-bot-team",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -57,6 +57,18 @@
             "en": "Bot team"
           },
           "icon": "bot",
+          "placement": [
+            "chat.panel",
+            "session.tab"
+          ]
+        },
+        {
+          "id": "switch",
+          "title": {
+            "zh": "调模型",
+            "en": "Model"
+          },
+          "icon": "model",
           "placement": [
             "chat.panel",
             "session.tab"
