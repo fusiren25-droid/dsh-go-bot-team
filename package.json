@@ -1,6 +1,7 @@
 {
   "name": "dsh-go-bot-team",
-  "version": "1.1.0",
+  "version": "1.2.0",
+  "private": true,
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -100,26 +101,5 @@
         }
       ]
     }
-  },
-  "description": "dsh-go 原生面板：在手机界面里查看 AgentTeams 团队、加成员、移成员、换模型。",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/fusiren25-droid/dsh-go-bot-team.git"
-  },
-  "keywords": [
-    "dsh",
-    "dsh-go",
-    "deepseek-harness",
-    "plugin",
-    "agent-teams",
-    "bot",
-    "team"
-  ],
-  "files": [
-    "lib",
-    "cordis.patch.yml",
-    "README.md",
-    "LICENSE"
-  ]
+  }
 }
