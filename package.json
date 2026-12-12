@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-bot-team",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -69,6 +69,18 @@
             "en": "Model"
           },
           "icon": "model",
+          "placement": [
+            "chat.panel",
+            "session.tab"
+          ]
+        },
+        {
+          "id": "captain",
+          "title": {
+            "zh": "队长",
+            "en": "Captain"
+          },
+          "icon": "user",
           "placement": [
             "chat.panel",
             "session.tab"
