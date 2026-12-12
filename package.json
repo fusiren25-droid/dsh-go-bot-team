@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-bot-team",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
